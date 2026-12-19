@@ -1,7 +1,7 @@
 # Based on https://hub.docker.com/layers/mosajjal/pproxy/latest-uv/images/sha256-f2a18b18f36bb590486bf1240757110edfe3c5aa8d6845c7c32d7ce12f36f3c6
 # But I repackage the image to provide a fresh image continuously
 
-FROM python:3.15.3@sha256:8592c9bbf1784fcd1527a9da79da79ee3cb292f691f680405ba70839f0f996f0
+FROM python:3.15.3@sha256:df4a11766eb1fc814c2c6ee97f40f2b1344721187b8ba625cd4339577823c1c3
 
 # renovate: datasource=pypi depName=pproxy
 ENV PPROXY_VERSION=2.7.9
